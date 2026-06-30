@@ -12,7 +12,7 @@ int main(void) {
     printf("Who are you?\n> ");
     scanf("%s", username);
     printf("Hello, %s!\n", username);
-    
+
     printf("Tossing a coin...\n");
     for (i = 1; i <= 3; i++) {
         coin = rand()%2;
