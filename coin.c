@@ -4,9 +4,15 @@
 
 int main(void) {
     int i;
+    char username[100];
     int coin;
     int cntH = 0, cntT = 0;
-    srand((unsigned)time(NULL)); 
+    srand((unsigned)time(NULL));
+
+    printf("Who are you?\n> ");
+    scanf("%s", username);
+    printf("Hello, %s!\n", username);
+    
     printf("Tossing a coin...\n");
     for (i = 1; i <= 3; i++) {
         coin = rand()%2;
