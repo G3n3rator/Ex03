@@ -27,6 +27,6 @@ int main(void) {
         }
     }
     printf("Heads: %d, Tails: %d\n", cntH, cntT);
-    if (cntH > cntT) printf("You won\n");
-    else printf("You lost\n");
+    if (cntH > cntT) printf("%s won!\n", username);
+    else printf("%s lost\n", username);
 }
